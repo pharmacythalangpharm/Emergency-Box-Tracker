@@ -1,7 +1,7 @@
 {
   "hospital": "ฝ่ายเภสัชกรรม โรงพยาบาลถลาง",
   "version": "1.0.0",
-  "updatedAt": "2026-12-02T16:42:24.275Z",
+  "updatedAt": "2026-12-02T16:44:19.737Z",
   "departments": [
     "แผนกผู้ป่วยฉุกเฉิน (ER)",
     "หอผู้ป่วยเวชสิริ 1",
@@ -351,11 +351,11 @@
       "id": "box-1792229193750",
       "boxNumber": "7",
       "department": "แผนกเภสัชกรรม",
-      "preparedDate": "2026-11-30",
-      "dispensedDate": "2026-11-30",
-      "preparedBy": "น.ส.จันทร์เพ็ญ ก้อนแก้ว",
+      "preparedDate": "2026-12-02",
+      "dispensedDate": "2026-12-02",
+      "preparedBy": "น.ส.ผกามาศ จิตรนาวี",
       "dispensedBy": "",
-      "verifiedBy": "ภญ.ธนพร เลิศสกุลบรรลือ",
+      "verifiedBy": "",
       "inventory": [
         {
           "medicineId": "med-7",
@@ -1736,11 +1736,11 @@
     {
       "id": "box-1792243362338",
       "boxNumber": "3",
-      "department": "แผนกผู้ป่วยฉุกเฉิน (ER)",
+      "department": "แผนกเภสัชกรรม",
       "preparedDate": "2026-12-02",
-      "dispensedDate": "2026-12-02",
+      "dispensedDate": "2026-07-24",
       "preparedBy": "น.ส.วริศรา ศรีทองชู",
-      "dispensedBy": "ภญ.อังคณา อนันต์ตันติกุล",
+      "dispensedBy": "",
       "verifiedBy": "ภญ.อังคณา อนันต์ตันติกุล",
       "inventory": [
         {
@@ -2966,11 +2966,11 @@
     {
       "id": "box-1792398231522",
       "boxNumber": "6",
-      "department": "แผนกผู้ป่วยฉุกเฉิน (ER)",
+      "department": "แผนกเภสัชกรรม",
       "preparedDate": "2026-12-02",
       "dispensedDate": "2026-12-02",
       "preparedBy": "น.ส.ผกามาศ จิตรนาวี",
-      "dispensedBy": "ภญ.อังคณา อนันต์ตันติกุล",
+      "dispensedBy": "",
       "verifiedBy": "ภญ.อังคณา อนันต์ตันติกุล",
       "inventory": [
         {
