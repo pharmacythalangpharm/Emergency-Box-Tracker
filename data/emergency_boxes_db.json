@@ -1,7 +1,7 @@
 {
   "hospital": "ฝ่ายเภสัชกรรม โรงพยาบาลถลาง",
   "version": "1.0.0",
-  "updatedAt": "2026-12-13T08:00:34.449Z",
+  "updatedAt": "2026-12-13T08:03:28.531Z",
   "departments": [
     "แผนกผู้ป่วยฉุกเฉิน (ER)",
     "หอผู้ป่วยเวชสิริ 1",
@@ -1334,12 +1334,12 @@
     {
       "id": "box-1792236635091",
       "boxNumber": "12",
-      "department": "หอผู้ป่วยเวชสิริ 3",
-      "preparedDate": "2026-09-07",
-      "dispensedDate": "2026-10-25",
-      "preparedBy": "น.ส.จันทร์เพ็ญ ก้อนแก้ว",
-      "dispensedBy": "ภญ. ธนศรี แสงรุ้ง",
-      "verifiedBy": "ภญ. ธนศรี แสงรุ้ง",
+      "department": "แผนกเภสัชกรรม",
+      "preparedDate": "2026-12-13",
+      "dispensedDate": "2026-12-13",
+      "preparedBy": "น.ส.ไพริน  นิลปานกัน",
+      "dispensedBy": ".",
+      "verifiedBy": "ภก. ธนากร ตันบุตร",
       "inventory": [
         {
           "medicineId": "med-7",
@@ -1401,7 +1401,7 @@
           "lots": [
             {
               "id": "lot-1792236635091-1",
-              "lotNo": "5J5852",
+              "lotNo": "2FD25012",
               "expDate": "2028-06-30",
               "qty": 2
             }
@@ -1454,7 +1454,13 @@
               "id": "lot-1792236635091-1",
               "lotNo": "J690013",
               "expDate": "2029-01-30",
-              "qty": 2
+              "qty": 1
+            },
+            {
+              "id": "lot-1797148803098-0.9845298847430726",
+              "lotNo": "J690171",
+              "expDate": "2029-05-21",
+              "qty": 1
             }
           ]
         },
@@ -2978,11 +2984,11 @@
     {
       "id": "box-1792398231522",
       "boxNumber": "6",
-      "department": "หอผู้ป่วยเวชสิริ 3",
+      "department": "แผนกเภสัชกรรม",
       "preparedDate": "2026-12-13",
       "dispensedDate": "2026-12-13",
       "preparedBy": "น.ส.อาซีกีน  สุเลาะ",
-      "dispensedBy": "ภก. ธนากร ตันบุตร",
+      "dispensedBy": ".",
       "verifiedBy": "ภก. ธนากร ตันบุตร",
       "inventory": [
         {
