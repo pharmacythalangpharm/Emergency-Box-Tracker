@@ -1,7 +1,7 @@
 {
   "hospital": "ฝ่ายเภสัชกรรม โรงพยาบาลถลาง",
   "version": "1.0.0",
-  "updatedAt": "2026-12-14T06:24:56.485Z",
+  "updatedAt": "2026-12-14T06:47:12.030Z",
   "departments": [
     "แผนกผู้ป่วยฉุกเฉิน (ER)",
     "หอผู้ป่วยเวชสิริ 1",
@@ -139,7 +139,7 @@
       "dispensedDate": "2026-12-14",
       "preparedBy": "น.ส.รุสนานี  สูแว",
       "dispensedBy": ".",
-      "verifiedBy": "",
+      "verifiedBy": "ภญ.วรนุช สิทธิสาร",
       "inventory": [
         {
           "medicineId": "med-7",
@@ -195,8 +195,8 @@
           "lots": [
             {
               "id": "lot-1792227500839-1",
-              "lotNo": "2FD26002",
-              "expDate": "2029-06-30",
+              "lotNo": "2FD260002",
+              "expDate": "2029-01-31",
               "qty": 2
             }
           ]
