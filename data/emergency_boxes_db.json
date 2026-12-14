@@ -1,7 +1,7 @@
 {
   "hospital": "ฝ่ายเภสัชกรรม โรงพยาบาลถลาง",
   "version": "1.0.0",
-  "updatedAt": "2026-12-14T06:47:12.030Z",
+  "updatedAt": "2026-12-14T06:50:34.998Z",
   "departments": [
     "แผนกผู้ป่วยฉุกเฉิน (ER)",
     "หอผู้ป่วยเวชสิริ 1",
@@ -139,7 +139,7 @@
       "dispensedDate": "2026-12-14",
       "preparedBy": "น.ส.รุสนานี  สูแว",
       "dispensedBy": ".",
-      "verifiedBy": "ภญ.วรนุช สิทธิสาร",
+      "verifiedBy": "",
       "inventory": [
         {
           "medicineId": "med-7",
@@ -195,8 +195,8 @@
           "lots": [
             {
               "id": "lot-1792227500839-1",
-              "lotNo": "2FD260002",
-              "expDate": "2029-01-31",
+              "lotNo": "2FD26002",
+              "expDate": "2029-06-30",
               "qty": 2
             }
           ]
@@ -2155,7 +2155,7 @@
       "dispensedDate": "2026-12-14",
       "preparedBy": "น.ส.รุสนานี  สูแว",
       "dispensedBy": "",
-      "verifiedBy": "",
+      "verifiedBy": "ภญ.กัลยกร แก่มือง",
       "inventory": [
         {
           "medicineId": "med-7",
@@ -2166,8 +2166,8 @@
           "lots": [
             {
               "id": "lot-1792245601002-1",
-              "lotNo": "L260576",
-              "expDate": "2028-06-24",
+              "lotNo": "L263431",
+              "expDate": "2030-09-24",
               "qty": 1
             }
           ]
@@ -2196,8 +2196,8 @@
           "lots": [
             {
               "id": "lot-1792245601002-1",
-              "lotNo": "J690147",
-              "expDate": "2028-05-20",
+              "lotNo": "J690185",
+              "expDate": "2028-07-13",
               "qty": 20
             }
           ]
