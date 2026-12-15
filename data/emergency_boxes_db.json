@@ -1,7 +1,7 @@
 {
   "hospital": "ฝ่ายเภสัชกรรม โรงพยาบาลถลาง",
   "version": "1.0.0",
-  "updatedAt": "2026-12-15T06:38:04.848Z",
+  "updatedAt": "2026-12-15T14:38:55.989Z",
   "departments": [
     "แผนกผู้ป่วยฉุกเฉิน (ER)",
     "หอผู้ป่วยเวชสิริ 1",
@@ -134,11 +134,11 @@
     {
       "id": "box-1792227500839",
       "boxNumber": "2",
-      "department": "แผนกเภสัชกรรม",
+      "department": "หอผู้ป่วยเวชสิริ 3",
       "preparedDate": "2026-12-14",
-      "dispensedDate": "2026-12-14",
+      "dispensedDate": "2026-12-15",
       "preparedBy": "น.ส.รุสนานี  สูแว",
-      "dispensedBy": ".",
+      "dispensedBy": "ภญ.ธนพร เลิศสกุลบรรลือ",
       "verifiedBy": "",
       "inventory": [
         {
